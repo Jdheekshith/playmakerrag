@@ -1,0 +1,21 @@
+Virat Kohli is one of the best batsmen in cricket.
+Cristiano Ronaldo is famous for football goal scoring.
+Lionel Messi won multiple Ballon d'Or awards.
+Nike football shoes are good for beginners.
+Yonex badminton rackets are lightweight and beginner friendly.
+MRF cricket bats are popular among aggressive batsmen.
+A good football striker needs speed, finishing, and movement off the ball.
+Long-distance swimmers benefit from high-volume aerobic training.
+Proper running shoes should match your foot type and training terrain.
+Tennis players improve serves with shoulder stability and consistent toss.
+Volleyball teams win by combining strong serve receive with fast transitions.
+Basketball guards develop agility through ladder drills and change-of-direction work.
+Effective recovery includes hydration, sleep, and stretching after workouts.
+Strength training helps athletes maintain power and prevent injury.
+A strong core supports better posture and balance in most sports.
+Good cricket fielding relies on quick footwork and accurate throwing.
+A balanced diet for athletes includes protein, carbohydrates, and healthy fats.
+Warm-up routines with dynamic movements reduce injury risk before training.
+Rowing endurance improves with consistent technique and stroke rate training.
+Cyclists should include hill repeats to build power and climbing ability.
+Flexible hips and shoulders help dodge opponents and improve mobility in sports.OPENAI_API_KEY=sk-...

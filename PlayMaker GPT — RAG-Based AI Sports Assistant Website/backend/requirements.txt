@@ -1,0 +1,8 @@
+flask
+flask-cors
+sentence-transformers
+faiss-cpu
+numpy
+openai
+streamlit
+requests
